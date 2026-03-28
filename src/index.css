@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply transition-colors duration-300;
+    background-color: #ffffff;
+    color: #000000;
+  }
+
+  body.dark-mode {
+    background-color: #0f172a;
+    color: #ffffff;
+  }
+}
+
+.cell-hover:hover {
+  @apply bg-gray-100 dark:bg-slate-800;
+}
+
+.dark-mode .cell-hover:hover {
+  background-color: #1e293b;
+}

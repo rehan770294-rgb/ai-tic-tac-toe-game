@@ -1,0 +1,5 @@
+{
+  "name": "Modern AI Tic-Tac-Toe",
+  "description": "A clean, modern Tic-Tac-Toe game featuring a smart AI opponent, score tracking, and persistent dark mode.",
+  "requestFramePermissions": []
+}
